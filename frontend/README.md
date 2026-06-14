@@ -1,0 +1,11 @@
+
+  # Customer portal - Real Estate website
+
+  This is a code bundle for Customer portal - Real Estate website. The original project is available at https://www.figma.com/design/go42Hgzv2EKk6dtKeXLPpE/Customer-portal---Real-Estate-website.
+
+  ## Running the code
+
+  Run `npm i` to install the dependencies.
+
+  Run `npm run dev` to start the development server.
+  
